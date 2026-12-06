@@ -5,3 +5,12 @@
 *.jpg binary
 *.gif binary
 *.zip binary
+# Agent files stay out of any zip made with git archive (a plugin zip must not ship them)
+CLAUDE.md export-ignore
+AGENTS.md export-ignore
+GEMINI.md export-ignore
+.claude export-ignore
+.cursor export-ignore
+.cursorrules export-ignore
+.windsurf export-ignore
+.mcp.json export-ignore
